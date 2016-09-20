@@ -42,7 +42,9 @@ Again, `[MEAL]` identifies the daily menu. Additional option is optional.
 Example order `@obedbot veg3p`
 
 # Spaghetti Leviathan
-See menu at http://leviathan.sk/bratislava/menu.html This menu does not change from day-to-day.
+See menu at http://leviathan.sk/bratislava/menu.html
+
+This menu does not change day-to-day.
 
 Orders close at 10:50.
 
