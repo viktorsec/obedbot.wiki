@@ -42,7 +42,7 @@ Again, `[MEAL]` identifies the daily menu. Additional option is optional.
 Example order `@obedbot veg3p`
 
 # Spaghetti Leviathan
-See menu at http://leviathan.sk/bratislava/menu.html
+See menu at http://leviathan.sk/bratislava/menu.html This menu does not change from day-to-day.
 
 Orders close at 10:50.
 
@@ -64,7 +64,7 @@ When you don't specify pasta type, it defaults to `spaghetti`.
 | Sou**p** of the day (**p**olievka) | `p` |
 | **T**iramisu | `t` |
 
-Following table shows orders assuming the user chose 600g of spaghetti without tiramisu/soup.
+Following table shows orders assuming the user chose 600g of spaghetti without tiramisu/soup. This is the canonical master list which should unambiguously map Vacuum abbreviations to Leviathan menu.
 
 | 🍝  | 📝  |
 | --- | --- |
