@@ -1,5 +1,7 @@
 Obedbot understands orders from Jedlo Pod Nos, Veglife, Spaghetti Leviathan and Billa.
-To order a meal mention `@obedbot` in a public message in channel `#obedy` on Slack using following codes.
+To order a meal mention `@obedbot` in a public message in channel `#obedy` on Slack using codes explained in this document.
+
+To edit an order, edit the Slack message. To delete an order, delete the Slack message.
 
 #### Table of Contents
 * [Jedlo Pod Nos](#jedlo-pod-nos)
