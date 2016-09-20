@@ -71,19 +71,19 @@ Following table shows orders assuming the user chose 600g of spaghetti without t
 | 🍝  | 📝  |
 | --- | --- |
 | Pasta of the day<sup>1</sup> (**d**ennej **p**onuky) | `dp600` |
-| Bolognese | `b600` |
-| Leviathan | `l600` |
-| Carbonara | `c600` |
-| Arrabiata | `a600` |
-| Vegetariana | `v600` |
-| Ricotta | `r600` |
-| Pesto siciliana | `s600` |
-| Papavero | `p600` |
-| Aglio, olio e peperoncino | `ao600` |
-| di Noce | `n600` |
-| Pesto Rosso | `pr600` |
-| Frutti di Bosco<sup>2</sup> | `f600` |
-| dalla Genovese | `g600` |
+| **B**olognese | `b600` |
+| **L**eviathan | `l600` |
+| **C**arbonara | `c600` |
+| **A**rrabiata | `a600` |
+| **V**egetariana | `v600` |
+| **R**icotta | `r600` |
+| Pesto **s**iciliana | `s600` |
+| **P**apavero | `p600` |
+| **A**glio, **o**lio e peperoncino | `ao600` |
+| di **N**oce | `n600` |
+| **P**esto **R**osso | `pr600` |
+| **F**rutti di Bosco<sup>2</sup> | `f600` |
+| dalla **G**enovese | `g600` |
 
 <sup>1</sup> usually broccoli
 
